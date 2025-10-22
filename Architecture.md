@@ -7,8 +7,6 @@ Uses Firebase Cloud Functions to process requests from the app.
 It checks logins, validates data, and sends information between the app and the database.
 Application Services:
 These are parts of the app logic that keep everything organized:
-<img width="708" height="689" alt="Capture" src="https://github.com/user-attachments/assets/e0cfeb38-3fef-4244-8162-0d7915ad1690" />
-
 AuthService → handles login and signup
 SkillService → manages user skills
 MatchService → finds skill matches between users
@@ -23,3 +21,5 @@ Google Places API → optional tool for finding local skill swaps.
 Build & Deployment:
 The app uses Firebase Hosting and GitHub Actions for deployment.
 Changes pushed to GitHub automatically update the live version.
+
+<img width="708" height="689" alt="Capture" src="https://github.com/user-attachments/assets/8de2476d-06fe-4856-9a9a-4da3927e5ced" />
