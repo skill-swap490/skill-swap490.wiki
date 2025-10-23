@@ -1,4 +1,9 @@
-This section describes the main screens of the app. Wireframes/screenshots should be embedded from `/images`.
+
+<img width="262" height="400" alt="image" src="https://github.com/user-attachments/assets/fcfc2130-986b-4c2c-b6aa-c918ec6f5297" />
+<img width="214" height="504" alt="image" src="https://github.com/user-attachments/assets/cad1527d-169e-4205-95b5-c33f7fb8efcb" />
+<img width="205" height="506" alt="image" src="https://github.com/user-attachments/assets/92a5cd55-57bf-417e-a68a-32f04f25797c" />
+<img width="221" height="504" alt="image" src="https://github.com/user-attachments/assets/556b27d4-5708-46b3-b431-ff22710ff232" />
+
 
 ---
 
