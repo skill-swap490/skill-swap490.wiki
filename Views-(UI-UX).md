@@ -6,13 +6,6 @@
 <img width="211" height="506" alt="image" src="https://github.com/user-attachments/assets/14c071e3-6656-4bce-8c01-11d7f0bc3163" />
 <img width="211" height="504" alt="image" src="https://github.com/user-attachments/assets/5c2130da-0986-480a-a93b-2909f2688a11" />
 
-
----
-
-# Views (UI/UX)
-
-This section describes the main screens of the SkillSwap app. Each screen corresponds to a key step in the user flow. Images should be embedded directly in the wiki’s `/images/` folder.
-
 ---
 
 ## Screen 1 – Intro
