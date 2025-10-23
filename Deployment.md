@@ -1,5 +1,3 @@
-# Deployment Plan
-
 ---
 
 ## Hosting
