@@ -1,5 +1,3 @@
-# Views (UI/UX)
-
 This section describes the main screens of the app. Wireframes/screenshots should be embedded from `/images`.
 
 ---
