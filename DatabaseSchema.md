@@ -1,5 +1,3 @@
-# Database Schema
-
 Firestore is a NoSQL document-based database.  
 
 ---
