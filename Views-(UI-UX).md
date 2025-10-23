@@ -9,44 +9,84 @@
 
 ---
 
-## Header / NavBar
-- Logo, search bar, profile menu, notifications
+# Views (UI/UX)
 
-## Landing Page
-- Value proposition
-- Trending skills carousel
-- CTA to sign up
+This section describes the main screens of the SkillSwap app. Each screen corresponds to a key step in the user flow. Images should be embedded directly in the wiki’s `/images/` folder.
 
-## Auth Pages
-- Login / Sign Up
-- Password reset
-- OAuth options
+---
 
-## Skills Browser
-- Grid/list view
-- Filters: category, rating, distance, price
-- Search box
+## Screen 1 – Intro
+**Purpose:** Introduces new users to SkillSwap’s value proposition.  
+**Functionality:**  
+- Displays three core benefits (Learn Skills, Share Expertise, Safe & Trusted)  
+- Personalized greeting (“Hello, Sarah!”)  
+- Clear call-to-action with **Get Started** button  
+**Navigation:** Pressing “Get Started” → Browse Categories  
 
-## Skill Detail
-- Owner profile card
-- Description
-- Contact / Start chat button
+![Intro Screen](images/intro.png)
 
-## Matches
-- Recommended matches cards
-- Accept / Skip buttons
-- Explanation (AI powered)
+---
 
-## Chat
-- Threads list
-- Chat thread with messages, images, typing indicators
+## Screen 2 – Browse Categories & Featured Offers
+**Purpose:** Serves as the home screen for discovering skills and people.  
+**Functionality:**  
+- Search bar to filter skills/services  
+- Category grid (Tech, Arts, Fitness, etc.)  
+- Featured Offers with user ratings, reviews, and **Connect** buttons  
+**Navigation:**  
+- Selecting a category → list of offers  
+- Pressing **Connect** → Request Swap screen  
 
-## Profile
-- Public profile
-- Skills, ratings, reviews
-- Request swap button
+![Browse Categories](images/browse-categories.png)
 
-## Settings
-- Account info
-- Notifications preferences
-- Privacy options
+---
+
+## Screen 3 – Messages / Active Swaps
+**Purpose:** Communication hub for managing ongoing exchanges.  
+**Functionality:**  
+- Tabs: **Active, Pending, Completed**  
+- Conversation cards show messages, scheduling details, quick actions  
+- Options to schedule, reply, or rate a session  
+**Navigation:**  
+- Clicking a conversation → chat thread  
+- Scheduling → calendar/availability  
+
+![Messages Screen](images/messages.png)
+
+---
+
+## Screen 4 – Profile Setup
+**Purpose:** Collects user details to personalize their teaching/learning profile.  
+**Functionality:**  
+- Upload photo, enter name, bio  
+- Add “Skills I can teach” & “Skills I want to learn” (tags)  
+- Preferences: online/in-person, location  
+**Navigation:** Completing setup activates profile, makes user visible in Featured Offers/search  
+
+![Profile Setup](images/profile-setup.png)
+
+---
+
+## Screen 5 – Request Swap
+**Purpose:** Lets users negotiate an exchange of skills.  
+**Functionality:**  
+- Shows **What You Offer** vs **What You Want**  
+- Suggested Match Terms (equal exchange, extended sessions, etc.)  
+- Confirm request → sends to other user for approval  
+**Navigation:** Accepted swaps → Messages/Active Swaps for scheduling  
+
+![Request Swap](images/request-swap.png)
+
+---
+
+## Screen 6 – Lesson Details (Instructor Profile)
+**Purpose:** Detailed view of a skill offering.  
+**Functionality:**  
+- Instructor bio, expertise, rating, reviews, location  
+- Lesson overview: content, level, duration, format  
+- Shows availability, sample work, student results  
+**Navigation:** User can **Book Session** or **Start Swap Request** → Request Swap flow  
+
+![Lesson Details](images/lesson-details.png)
+
+---
