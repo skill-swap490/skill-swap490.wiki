@@ -1,5 +1,3 @@
-# Design Considerations
-
 ---
 
 ## State Management
