@@ -5,11 +5,11 @@ Welcome to the SkillSwap project wiki! This wiki contains all documentation requ
 ---
 
 ## Team Members
-- Talin Keshesh – Backend Functions + Auth/Rules  
+- Talin Keshesh –   Lead Frontend + Integrations  
 - Sako Asatryan – Data Models + Chat System  
 - Zakir Rizvi – CI/CD + Testing  
 - BachViet Nguyen – Search/AI + Location Services  
-- Justin Kalski – Lead Frontend + Integrations  
+- Justin Kalski – Backend Functions + Auth/Rules
 
 ---
 
