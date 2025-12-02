@@ -116,7 +116,3 @@ swaps (1) ──→ (N) reviews ←── (N) users
 <li>Payment integration for premium skills</li>
 </ul>
 <hr>
-<h2>Questions or Suggestions?</h2>
-<p>Feel free to open an issue or reach out if you have questions about the schema design!</p></body></html><!--EndFragment-->
-</body>
-</html>
