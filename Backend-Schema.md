@@ -4,7 +4,7 @@
 <p>This document outlines the database structure for the skill-swapping platform where users can exchange skills peer-to-peer.</p>
 <hr>
 <h2>Tables</h2>
-<h3>👤 users (Existing)</h3>
+<h3> users (Existing)</h3>
 <p>Core user profiles with authentication and profile information.</p>
 
 Field | Type | Key | Description
